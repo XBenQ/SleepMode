@@ -1,25 +1,5 @@
-# 個人喚醒紀錄與本機設定
-logs/
-settings.ini
-
-# 歷代版本備份資料夾
+﻿logs/
 backups/
-
-# Google 雲端硬碟同步衝突複本
-* (1).*
-* (2).*
-* (3).*
-
-# 本機發佈輔助腳本
-publish-github.ps1
-
-# 暫存與系統檔案
-*.log
+settings.ini
 *.tmp
-*.bak
-Thumbs.db
-Desktop.ini
-.DS_Store
-.vs/
-*.user
-*.suo
+
