@@ -232,18 +232,18 @@
 
 ### Added（新增功能）
 - 建立 Windows 桌面小程式 **睡覺模式 (`睡覺模式.exe`)**，點擊執行後可立即將系統音訊設為靜音並關閉電腦螢幕（不中斷背景程式運作、不強制進入系統休眠）。
-- **`AudioController`（[SleepMode.cs](file:///e:/Google雲端硬碟/Ben/Antigravity%20project/AI/睡覺模式/SleepMode.cs)）**：透過 Windows Core Audio COM 介面（`IMMDeviceEnumerator`、`IMMDeviceCollection`、`IMMDevice`、`IAudioEndpointVolume`）將所有作用中音訊輸出裝置及預設輸出角色（`Multimedia`、`Console`、`Communications`）明確設為靜音（`SetMute(true)`），避免傳統按鍵切換方式在原本已靜音時誤取消靜音。
-- **`DisplayController`（[SleepMode.cs](file:///e:/Google雲端硬碟/Ben/Antigravity%20project/AI/睡覺模式/SleepMode.cs)）**：在等待滑鼠按鍵與 Enter/空白鍵釋放並穩定延遲（預設 `650 ms`）後，透過隱藏視窗 `SleepDispatchForm` 發送 `WM_SYSCOMMAND` (`SC_MONITORPOWER`, `MONITOR_OFF = 2`) 關閉電腦螢幕，避免雙擊瞬間放開按鍵或微動滑鼠立即喚醒螢幕，同時避免 `HWND_BROADCAST` 因背景無回應視窗導致卡住。
+- **`AudioController`（[SleepMode.cs](./SleepMode.cs)）**：透過 Windows Core Audio COM 介面（`IMMDeviceEnumerator`、`IMMDeviceCollection`、`IMMDevice`、`IAudioEndpointVolume`）將所有作用中音訊輸出裝置及預設輸出角色（`Multimedia`、`Console`、`Communications`）明確設為靜音（`SetMute(true)`），避免傳統按鍵切換方式在原本已靜音時誤取消靜音。
+- **`DisplayController`（[SleepMode.cs](./SleepMode.cs)）**：在等待滑鼠按鍵與 Enter/空白鍵釋放並穩定延遲（預設 `650 ms`）後，透過隱藏視窗 `SleepDispatchForm` 發送 `WM_SYSCOMMAND` (`SC_MONITORPOWER`, `MONITOR_OFF = 2`) 關閉電腦螢幕，避免雙擊瞬間放開按鍵或微動滑鼠立即喚醒螢幕，同時避免 `HWND_BROADCAST` 因背景無回應視窗導致卡住。
 - **系統匣常駐模式 (`--tray`)**：支援透過 `--tray` 參數常駐於右下角系統匣，左鍵點擊圖示即可觸發睡覺模式，右鍵選單提供立即睡覺、僅靜音、解除靜音與結束圖示選項，並以 `Mutex` 防止重複開啟。
 - **輔助 CLI 參數**：支援 `--delay <毫秒>`、`--mute-only`、`--unmute`、`--status`、`--help` / `-h` / `/?`。
-- **專屬應用程式圖示與建置腳本**：生成多尺寸高解析度圖示 [SleepMode.ico](file:///e:/Google雲端硬碟/Ben/Antigravity%20project/AI/睡覺模式/SleepMode.ico)（`16x16`、`32x32`、`48x48`、`256x256`）並內嵌至 `睡覺模式.exe`，並提供 [build.ps1](file:///e:/Google雲端硬碟/Ben/Antigravity%20project/AI/睡覺模式/build.ps1) 建置腳本。
+- **專屬應用程式圖示與建置腳本**：生成多尺寸高解析度圖示 [SleepMode.ico](./SleepMode.ico)（`16x16`、`32x32`、`48x48`、`256x256`）並內嵌至 `睡覺模式.exe`，並提供 [build.ps1](./build.ps1) 建置腳本。
 
 ### 受影響與新增檔案
-- `e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\SleepMode.cs`
-- `e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\SleepMode.ico`
-- `e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\build.ps1`
-- `e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\睡覺模式.exe`
-- `e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\CHANGELOG.md`
+- `SleepMode.cs`
+- `SleepMode.ico`
+- `build.ps1`
+- `睡覺模式.exe`
+- `CHANGELOG.md`
 
 ### 驗證結果（2026-11-12）
 - 使用 `csc.exe` 透過 `build.ps1` 編譯成功，產出 `睡覺模式.exe`（61,952 bytes），無錯誤與警告。

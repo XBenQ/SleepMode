@@ -2,11 +2,11 @@
 
 ## 1. 專案總覽與環境資訊 (Project Overview & Environment)
 - **所屬專案**：`AI`
-- **子資料夾路徑**：`e:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式`
+- **子資料夾路徑**：`<project-root>/睡覺模式`（相對位置，勿將本機私人路徑提交至公開倉庫）
 - **核心目標**：Windows 一鍵進入「睡覺模式」（靜音 ＋ 5 秒穩定倒數關閉螢幕 ＋ 喚醒現場實證與多層次異常喚醒自動重關守護）、右下角系統匣與極簡懸浮控制小卡片、中／英雙語即時切換與內建喚醒／睡眠分析報告中心。
 - **技術棧**：`C#`（.NET Framework WinForms，模組化拆分 `SleepMode.cs`、`DashboardForms.cs`、`WakeAnalyzer.cs`、`Localization.cs`）+ PowerShell 編譯腳本 `build.ps1`。
 - **編譯指令**：於本資料夾執行 `powershell -ExecutionPolicy Bypass -File build.ps1`（編譯前須先關閉常駐中之 `睡覺模式.exe` 並完成備份）。
-- **外部綁定**：Windows 桌面捷徑 `睡覺模式.lnk` 直接指向 `E:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\睡覺模式.exe`（**嚴禁更動路徑**）；GitHub 公開倉庫：`https://github.com/XBenQ/SleepMode`（Release `v1.6.0`：`https://github.com/XBenQ/SleepMode/releases/tag/v1.6.0`）。
+- **外部綁定**：本機桌面捷徑 `睡覺模式.lnk` 直接指向執行檔 `睡覺模式.exe`（**嚴禁更動路徑**）；GitHub 公開倉庫：`https://github.com/XBenQ/SleepMode`（Release `v1.6.0`：`https://github.com/XBenQ/SleepMode/releases/tag/v1.6.0`）。
 
 ---
 
