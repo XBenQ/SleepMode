@@ -6,7 +6,7 @@
 - **核心目標**：Windows 一鍵進入「睡覺模式」（靜音 ＋ 5 秒穩定倒數關閉螢幕 ＋ 喚醒現場實證與多層次異常喚醒自動重關守護）、右下角系統匣與極簡懸浮控制小卡片、中／英雙語即時切換與內建喚醒／睡眠分析報告中心。
 - **技術棧**：`C#`（.NET Framework WinForms，模組化拆分 `SleepMode.cs`、`DashboardForms.cs`、`WakeAnalyzer.cs`、`Localization.cs`）+ PowerShell 編譯腳本 `build.ps1`。
 - **編譯指令**：於本資料夾執行 `powershell -ExecutionPolicy Bypass -File build.ps1`（編譯前須先關閉常駐中之 `睡覺模式.exe` 並完成備份）。
-- **外部綁定**：Windows 桌面捷徑 `睡覺模式.lnk` 直接指向 `E:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\睡覺模式.exe`（**嚴禁更動路徑**）。
+- **外部綁定**：Windows 桌面捷徑 `睡覺模式.lnk` 直接指向 `E:\Google雲端硬碟\Ben\Antigravity project\AI\睡覺模式\睡覺模式.exe`（**嚴禁更動路徑**）；GitHub 公開倉庫：`https://github.com/XBenQ/SleepMode`（Release `v1.6.0`：`https://github.com/XBenQ/SleepMode/releases/tag/v1.6.0`）。
 
 ---
 
@@ -43,6 +43,15 @@
 ---
 
 ## 5. 詳細變更歷程 (Chronological History Log)
+
+### `v1.6.0`（GitHub 圖文發布與 Release 上架）— 2026-12-23
+- **變更類型**：`Added` / `Changed`
+- **受影響檔案**：`README.md`、`docs/images/ui-showcase.png`、`docs/images/analysis-report-zh.png`、`docs/images/analysis-report-en.png`、`PROJECT_HISTORY.md`
+- **具體變更內容**：
+  1. 以乾淨示範日誌資料實際渲染並截取 3 張真實介面高畫質截圖（控制小卡片／倒數 HUD／自動重關守護／中英分析報告），確認零私人路徑與隱私外洩。
+  2. 將 `README.md` 升級為繁體中文＋英文雙語版，補齊專案特點、下載方式、安裝方式、使用方式、CLI 參數與 FAQ，通過 `validate_publish.py` 全數檢查（`[PASS]`）。
+  3. 推送至公開倉庫 `https://github.com/XBenQ/SleepMode` 並建立首個正式 Release `v1.6.0`，上傳 `SleepMode_v1.6.0_win64.zip`（`150,495 bytes`）與 `SleepMode.exe`（`175,616 bytes`，原中文檔名於 GitHub Releases 會被轉為 `default.exe`，已替換為英文檔名）。
+- **測試與驗證結果**：`validate_publish.py` 通過（Exit Code `0`）；`gh repo view` 與 `gh release view v1.6.0` 回查附件與標籤均正確無誤。
 
 ### `v1.6.0` — 2026-12-05 06:39 (+08:00)
 - **變更類型**：`Added` / `Fixed` / `Changed`

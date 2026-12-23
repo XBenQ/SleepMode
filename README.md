@@ -39,7 +39,7 @@
 
 ### 方式一：下載最新版成品（一般使用者推薦）
 1. 前往本專案的 [Releases 最新版本頁面](https://github.com/XBenQ/SleepMode/releases/latest)。
-2. 下載 **`SleepMode_v1.6.0_win64.zip`**（免安裝完整壓縮包）或單一執行檔 **`睡覺模式.exe`**。
+2. 下載 **`SleepMode_v1.6.0_win64.zip`**（免安裝完整壓縮包，內含 `睡覺模式.exe`）或單一執行檔 **`SleepMode.exe`**（與 `睡覺模式.exe` 為同一檔案，因應 GitHub Releases 英文檔名規則命名）。
 3. 若下載壓縮包，請先解壓縮至任意固定資料夾即可使用。
 
 ### 方式二：透過 Git 取得原始碼（開發者）
@@ -184,7 +184,7 @@ Built to stop overnight screen wakeups caused by optical mouse micro-jitter, wir
 
 ### Option 1: Download Prebuilt Release (Recommended)
 1. Visit the [Latest Releases page](https://github.com/XBenQ/SleepMode/releases/latest).
-2. Download **`SleepMode_v1.6.0_win64.zip`** (portable bundle) or the standalone **`睡覺模式.exe`**.
+2. Download **`SleepMode_v1.6.0_win64.zip`** (portable bundle containing `睡覺模式.exe`) or the standalone **`SleepMode.exe`**.
 3. If downloading the ZIP archive, extract it to any folder and run immediately.
 
 ### Option 2: Clone Source Code (Developers)
